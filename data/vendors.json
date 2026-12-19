@@ -37,7 +37,7 @@
     "product": "ChatGPT Enterprise and Edu",
     "baa": "some-plans",
     "how_to_get_it": "Through sales, with the Regulated Workspace",
-    "watch_out_for": "Improved memory, browser use in the cloud and tasks triggered by connected apps are not covered, and others. OpenAI's pages disagree on Codex Cloud, so ask",
+    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
     "quote": "For a BAA for a sales-managed ChatGPT Enterprise or Edu account, contact sales.",
     "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
     "exclusions": [
@@ -57,6 +57,16 @@
         "quote": "Codex Cloud is not an Eligible Service and is not covered by the BAA",
         "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
         "check": "manual"
+      },
+      {
+        "quote": "Early access features when available in the workspace do not support HIPAA compliance and should not be used with PHI.",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
+      },
+      {
+        "quote": "Customer and its End Users may not use the Eligible Services to maintain PHI as a part of a designated record set (as defined in HIPAA).",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
       }
     ],
     "sources": [
@@ -73,7 +83,7 @@
     "product": "ChatGPT for Healthcare",
     "baa": "yes",
     "how_to_get_it": "Through sales or AWS Marketplace",
-    "watch_out_for": "Improved memory, browser use in the cloud and tasks triggered by connected apps are not covered, and others. OpenAI's pages disagree on Codex Cloud, so ask",
+    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
     "quote": "Availability of a Business Associate Agreement (BAA) with OpenAI",
     "quote_source": "https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare",
     "exclusions": [
@@ -93,6 +103,16 @@
         "quote": "Codex Cloud is not an Eligible Service and is not covered by the BAA",
         "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
         "check": "manual"
+      },
+      {
+        "quote": "Early access features when available in the workspace do not support HIPAA compliance and should not be used with PHI.",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
+      },
+      {
+        "quote": "Customer and its End Users may not use the Eligible Services to maintain PHI as a part of a designated record set (as defined in HIPAA).",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
       }
     ],
     "sources": [
@@ -109,7 +129,7 @@
     "product": "ChatGPT for Clinicians",
     "baa": "some-plans",
     "how_to_get_it": "Online, in Settings > Agreements, if you are authorized to sign",
-    "watch_out_for": "One verified US clinician, not a whole practice. Third-party GPTs and connected apps need their own agreements. Improved memory is not covered, and others",
+    "watch_out_for": "One verified US clinician, not a whole practice. Improved memory and early access features are not covered, and others. Third-party GPTs and connected apps need their own agreements. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\")",
     "quote": "Eligible individual clinicians can review and sign a Business Associate Agreement (BAA).",
     "quote_source": "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians",
     "exclusions": [
@@ -120,11 +140,22 @@
       {
         "quote": "This feature is not covered under your BAA. PHI should not be entered when using this feature.",
         "source": "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality"
+      },
+      {
+        "quote": "Early access features when available in the workspace do not support HIPAA compliance and should not be used with PHI.",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
+      },
+      {
+        "quote": "Customer and its End Users may not use the Eligible Services to maintain PHI as a part of a designated record set (as defined in HIPAA).",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
       }
     ],
     "sources": [
       "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians",
-      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality"
+      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality",
+      "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"
     ],
     "source_type": "official",
     "last_checked": "2026-12-19"
@@ -151,7 +182,7 @@
     "product": "Claude Enterprise",
     "baa": "some-plans",
     "how_to_get_it": "Online, if eligible. The Primary Owner accepts the BAA and turns on HIPAA",
-    "watch_out_for": "Turning on HIPAA alone does not cover Claude Code or Cowork. Claude Console, connectors, plugins, Claude in Chrome and most beta features are not covered, and others",
+    "watch_out_for": "Turning on HIPAA alone does not cover Claude Code or Cowork. Claude Console, connectors, plugins, Claude in Chrome and most beta features are not covered, and others. Check your BAA date: Enterprise needs one accepted after December 2, 2025",
     "quote": "Only the Primary Owner of the organization can accept the BAA and enable HIPAA.",
     "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
     "exclusions": [
@@ -170,6 +201,14 @@
       {
         "quote": "Accepting the terms doesn't add BAA coverage.",
         "source": "https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers"
+      },
+      {
+        "quote": "Covered under versions of the BAA accepted after 12/2/25",
+        "source": "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers"
+      },
+      {
+        "quote": "If your organization signed a BAA for Claude API usage before December 2, 2025, that agreement only covers API usage",
+        "source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans"
       }
     ],
     "sources": [
@@ -355,15 +394,16 @@
   {
     "category": "assistants",
     "vendor": "xAI",
-    "product": "Grok apps",
+    "product": "Grok chat apps",
     "baa": "unclear",
     "how_to_get_it": "No BAA route found",
-    "watch_out_for": "xAI's BAA request form is for its APIs. We found nothing that covers the apps. Keep PHI out",
+    "watch_out_for": "The BAA request form is for its APIs. We found nothing that covers the chat apps, so keep PHI out. Grok Build, the coding tool, is under coding tools below. The x.ai link now redirects to a site that names the company as SpaceX Super Intelligence LLC (SpaceXSI)",
     "quote": "Request a Business Associate Agreement (BAA) from SpaceXSI to enable HIPAA compliance when using SpaceXSI APIs.",
     "quote_source": "https://x.ai/legal/baa",
     "sources": [
       "https://x.ai/legal/baa",
-      "https://x.ai/legal/terms-of-service-enterprise"
+      "https://x.ai/legal/terms-of-service-enterprise",
+      "https://x.ai/legal/faq-enterprise"
     ],
     "source_type": "official",
     "last_checked": "2026-12-19"
@@ -374,13 +414,18 @@
     "product": "OpenAI API",
     "baa": "some-plans",
     "how_to_get_it": "Online, in organization settings. Needs some API usage history first",
-    "watch_out_for": "Only listed endpoints, and only with Modified Retention on for each project",
+    "watch_out_for": "Only listed endpoints, and only with Modified Retention on for each project. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\")",
     "quote": "Self-serve enrollment requires an established history of API usage.",
     "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
     "exclusions": [
       {
         "quote": "Your organization must also be provisioned with Modified Retention, unless OpenAI specifies otherwise.",
         "source": "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality"
+      },
+      {
+        "quote": "Customer and its End Users may not use the Eligible Services to maintain PHI as a part of a designated record set (as defined in HIPAA).",
+        "source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+        "check": "manual"
       }
     ],
     "sources": [
@@ -397,7 +442,7 @@
     "product": "Claude API",
     "baa": "some-plans",
     "how_to_get_it": "Online in the Claude Console if eligible, otherwise through sales",
-    "watch_out_for": "Using the Claude Console with PHI is not covered. Nor are Batch, the Files API, code execution, web fetch, the MCP connector, Managed Agents or, by default, newer web search versions. This is a partial list",
+    "watch_out_for": "Using the Claude Console with PHI is not covered. Nor are Batch, the Files API, code execution, web fetch, the MCP connector, Managed Agents or, by default, newer web search versions, and others. Check your BAA date: many covered features, such as web search and prompt caching, need one accepted after April 1, 2026",
     "quote": "Eligible organizations can review and execute the BAA and enable HIPAA readiness directly",
     "quote_source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
     "exclusions": [
@@ -420,6 +465,10 @@
       {
         "quote": "In Claude Managed Agents, no feature is eligible for Legacy ZDR or HIPAA readiness",
         "source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+      },
+      {
+        "quote": "Covered under versions of the BAA accepted after 4/1/26",
+        "source": "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers"
       }
     ],
     "sources": [
@@ -436,7 +485,7 @@
     "product": "Claude through AWS, Google Cloud or Microsoft",
     "baa": "some-plans",
     "how_to_get_it": "Depends on who runs it",
-    "watch_out_for": "Anthropic's BAA does not cover Claude on Amazon Bedrock or Google-managed Claude. There you need the cloud provider's. Anthropic's pages differ on other Claude bought through a cloud provider, so confirm in writing",
+    "watch_out_for": "Amazon Bedrock and Google-managed Claude need the cloud provider's BAA, not Anthropic's. Anthropic lists Claude Platform on AWS, Claude in Microsoft Foundry and its own managed Claude on Google Cloud as eligible, but another of its pages says its BAA excludes cloud providers. Get it in writing",
     "quote": "HIPAA readiness applies to the eligible features that Claude Platform on AWS supports.",
     "quote_source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
     "exclusions": [
@@ -514,9 +563,9 @@
     "category": "model-platforms",
     "vendor": "Google",
     "product": "Gemini API and Google AI Studio",
-    "baa": "unclear",
-    "how_to_get_it": "No BAA route found",
-    "watch_out_for": "Google's terms say not to send patient data through it without Google's prior written consent. They also rule out use in clinical practice. Not the same as Google Cloud",
+    "baa": "no",
+    "how_to_get_it": "Not allowed without Google's prior written consent",
+    "watch_out_for": "Google's terms ban sending patient data through it unless Google has agreed in writing first. They also rule out use in clinical practice. Not the same as Google Cloud",
     "quote": "you will not use the APIs for any purpose or in any manner involving transmitting protected health information to Google unless you have received prior written consent to such use from Google.",
     "quote_source": "https://developers.google.com/terms",
     "exclusions": [
@@ -618,7 +667,7 @@
     "product": "Grok API",
     "baa": "some-plans",
     "how_to_get_it": "By request, with a questionnaire",
-    "watch_out_for": "PHI may only go through its zero data retention API. Confirm which features are covered in writing",
+    "watch_out_for": "PHI may only go through its zero data retention API. Confirm which features are covered in writing. The x.ai link now redirects to a site that names the company as SpaceX Super Intelligence LLC (SpaceXSI)",
     "quote": "To inquire about a Business Associate Agreement (BAA), please complete our BAA Questionnaire.",
     "quote_source": "https://x.ai/legal/faq-enterprise",
     "exclusions": [
@@ -663,10 +712,20 @@
     "product": "GroqCloud",
     "baa": "yes",
     "how_to_get_it": "Published BAA addendum that you accept or sign",
-    "watch_out_for": "Beta, preview and free services are not covered",
+    "watch_out_for": "Groq's \"compound AI systems\" are excluded even when they are out of preview, so keep PHI out of them. Beta, preview and free services are not covered either",
     "quote": "This BAA will be effective on the date it is signed or accepted by the Customer.",
     "quote_source": "https://console.groq.com/docs/legal/customer-business-associate-addendum",
     "exclusions": [
+      {
+        "quote": "Groq’s compound AI systems that are generally available for production use by customers are excluded from the BAA.",
+        "source": "https://trust.groq.com/faq",
+        "check": "manual"
+      },
+      {
+        "quote": "Customers should not use Groq’s compound AI systems for processing PHI.",
+        "source": "https://trust.groq.com/faq",
+        "check": "manual"
+      },
       {
         "quote": "excluding Beta Services and any features, products, or services that are not generally available, in alpha, beta, pre-production, preview, demo, trial stage or access, or provided for free or at no additional charge",
         "source": "https://console.groq.com/docs/legal/customer-business-associate-addendum"
@@ -784,7 +843,7 @@
     "vendor": "Telnyx",
     "product": "Telnyx voice, SIP, fax and US messaging",
     "baa": "some-plans",
-    "how_to_get_it": "Through sales. You must meet spending levels it does not publish",
+    "how_to_get_it": "Through sales. You must meet its \"commercial thresholds\", which it does not publish",
     "watch_out_for": "WebRTC, video, WhatsApp and non-US messaging are not covered, and others. Calls are not encrypted by default",
     "quote": "Telnyx offers a BAA to customers who meet its commercial thresholds",
     "quote_source": "https://support.telnyx.com/en/articles/3347891-hipaa-baas-and-the-conduit-exception",
@@ -900,10 +959,25 @@
     "product": "ElevenLabs agents, text to speech and speech to text",
     "baa": "some-plans",
     "how_to_get_it": "Enterprise plan, through sales",
-    "watch_out_for": "An agent without Zero Retention Mode is not covered. Only approved AI models. The page we could open names agents, so ask about the rest",
+    "watch_out_for": "The speech APIs and agents are covered only with Zero Retention Mode on. For agents, the BAA covers the conversation only, so keep PHI out of prompts and other settings. Agents may only use approved AI models",
     "quote": "BAAs are only available to enterprise customers.",
     "quote_source": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa",
     "exclusions": [
+      {
+        "quote": "Covered Services, to the extent that Zero Retention Mode is enabled in connection therewith (HIPAA-eligible services):",
+        "source": "https://compliance.elevenlabs.io/faq",
+        "check": "manual"
+      },
+      {
+        "quote": "Agent configuration data is persisted, meaning it is not covered by Zero Retention Mode and should not contain PHI.",
+        "source": "https://compliance.elevenlabs.io/faq",
+        "check": "manual"
+      },
+      {
+        "quote": "For ElevenAgents, your Business Associate Agreement applies only to conversation content.",
+        "source": "https://compliance.elevenlabs.io/faq",
+        "check": "manual"
+      },
       {
         "quote": "such agent is no longer deemed a covered service for purposes of the BAA",
         "source": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa"
@@ -1517,6 +1591,11 @@
       {
         "quote": "Third-party services and integrations are not automatically covered by Grok Build's BAA.",
         "source": "https://docs.grok.com/build/agents-window/enterprise/baa"
+      },
+      {
+        "quote": "HIPAA BAAs are available exclusively for Enterprise plan customers.",
+        "source": "https://trust.cursor.com/faq",
+        "check": "manual"
       }
     ],
     "sources": [
@@ -1531,7 +1610,7 @@
     "vendor": "Anthropic",
     "product": "Claude Code",
     "baa": "some-plans",
-    "how_to_get_it": "Claude Enterprise with HIPAA on, plus a second HIPAA configuration. One Anthropic page says that step needs an Anthropic account team, another doesn't, so ask. Approved zero data retention is another route",
+    "how_to_get_it": "Claude Enterprise with HIPAA on, plus a second HIPAA setting for Claude Code. You may need an Anthropic account team to turn that on",
     "watch_out_for": "Not covered in VS Code or JetBrains, or when run through Amazon Bedrock, Google Cloud, Microsoft Foundry or an AI gateway, and others",
     "quote": "Enabling HIPAA alone doesn't bring Claude Code or Cowork under your BAA.",
     "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",

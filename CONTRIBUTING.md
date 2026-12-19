@@ -27,7 +27,7 @@ We don't use blog roundups, sales emails or screenshots as proof. If the only so
 |---|---|
 | `yes` | Offers a BAA, with no higher plan stated as a requirement |
 | `some-plans` | Needs a certain plan, a paid add-on or specific settings |
-| `no` | The vendor says there is no BAA for this plan or product |
+| `no` | No BAA for this plan or product, or the vendor's terms ban patient data |
 | `unclear` | No clear official answer. Never read silence as a "no" |
 
 Both scripts use only Python's standard library, so there's nothing to install.
