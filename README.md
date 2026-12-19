@@ -17,14 +17,15 @@ We cover 71 products and plans. Nearly every row links to the vendor's own page,
 | Question | Short answer |
 |---|---|
 | **Can I use ChatGPT with patient data?** | Not on Free, Plus, Pro or Business. OpenAI offers a BAA for ChatGPT for Healthcare, ChatGPT for Clinicians, and Enterprise or Edu with the Regulated Workspace |
-| **Can I use Claude with patient data?** | Not on Free, Pro, Max, Ultra or Team. Anthropic offers a BAA for Claude Enterprise and the Claude API, for listed features only |
-| **Can I use Gemini with patient data?** | With a work account, yes, once your Workspace admin accepts Google's BAA. We found no BAA for personal accounts |
+| **Can I use Claude with patient data?** | Not on Free, Pro, Max, Ultra or Team. Anthropic offers a BAA for Claude Enterprise and the Claude API, for listed features only. Claude Code and Cowork need an extra step |
+| **Can I use Gemini with patient data?** | In the main Gemini app and Workspace apps on a work account, yes, once your admin accepts Google's BAA. Not in Gemini in Chrome, the team plan in Gemini for business, or custom agents in Workspace. We found no BAA for personal accounts |
+| **Can I use the Gemini API with patient data?** | Not without Google's prior written consent, its terms say. That covers Google AI Studio too. Gemini through Google Cloud is a separate product with its own BAA |
 | **Is NotebookLM covered?** | Not the Workspace version, now called Gemini Notebook. The Google Cloud version is on Google's covered list |
-| **Is Microsoft Copilot covered?** | Microsoft 365 Copilot on a work account is, but not its web searches. We found no BAA for personal accounts |
-| **Is Azure OpenAI covered?** | Yes. Microsoft lists models sold by Azure, which include all Azure OpenAI models. Models from other providers are left out unless Microsoft says otherwise |
-| **Is Amazon Bedrock covered?** | Yes, once you accept the AWS BAA |
+| **Is Microsoft Copilot covered?** | Microsoft 365 Copilot on a work account is, but not its web searches, and each agent has its own terms to check. We found no BAA for personal accounts |
+| **Is Azure OpenAI covered?** | Yes. Microsoft lists models sold by Azure, which include all Azure OpenAI models. Models from other providers are left out unless Microsoft says otherwise, and some web search tools fall outside its terms |
+| **Is Amazon Bedrock covered?** | Yes, once you accept the AWS BAA. AWS says its new sign-up experience is not designed for regulated workloads |
 | **Will Zapier sign a BAA?** | No. Zapier says it can't, and that patient data isn't supported |
-| **Can I paste patient data into GitHub Copilot?** | No. GitHub doesn't sign BAAs, and says Microsoft's BAA doesn't apply to it |
+| **Can I paste patient data into GitHub Copilot?** | No. GitHub doesn't sign BAAs, and says Microsoft's BAA doesn't apply to its services. We read this as including Copilot |
 
 A signed BAA doesn't make you HIPAA-compliant by itself. You still need the right settings, access rules and staff habits.
 
@@ -52,6 +53,8 @@ A signed BAA doesn't make you HIPAA-compliant by itself. You still need the righ
 
 **PHI** means protected health information: patient data that HIPAA protects.
 
+**"And others" means the vendor leaves out more than we can fit.** The last column links to the source. Where the limits are on a different page, it links to that too.
+
 ## AI assistants
 
 The apps your staff open in a browser or on a phone.
@@ -61,21 +64,21 @@ The apps your staff open in a browser or on a phone.
 |---|---|---|---|---|
 | **ChatGPT Free, Plus and Pro** | 🔴&nbsp;No | Not available | OpenAI says these plans may not be used with PHI | [Source](https://cdn.openai.com/osa/baa-hipaa-guide.pdf) |
 | **ChatGPT Business** | 🔴&nbsp;No | Not available | Paying per seat does not change this | [Source](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) |
-| **ChatGPT Enterprise and Edu** | 🟡&nbsp;Some&nbsp;plans | Through sales, with the Regulated Workspace | Only listed features. Improved memory is not covered, and connected apps need their own review. OpenAI's pages disagree on Codex Cloud, so ask | [Source](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) |
-| **ChatGPT for Healthcare** | 🟢&nbsp;Yes | Through sales or AWS Marketplace | Only the features on OpenAI's eligible list | [Source](https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare) |
-| **ChatGPT for Clinicians** | 🟡&nbsp;Some&nbsp;plans | Online, in Settings > Agreements | One verified US clinician, not a whole practice. The person signing must be authorized to sign | [Source](https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians) |
+| **ChatGPT Enterprise and Edu** | 🟡&nbsp;Some&nbsp;plans | Through sales, with the Regulated Workspace | Improved memory, browser use in the cloud and tasks triggered by connected apps are not covered, and others. OpenAI's pages disagree on Codex Cloud, so ask | [Source](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) · [Limits](https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality) |
+| **ChatGPT for Healthcare** | 🟢&nbsp;Yes | Through sales or AWS Marketplace | Improved memory, browser use in the cloud and tasks triggered by connected apps are not covered, and others. OpenAI's pages disagree on Codex Cloud, so ask | [Source](https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare) · [Limits](https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality) |
+| **ChatGPT for Clinicians** | 🟡&nbsp;Some&nbsp;plans | Online, in Settings > Agreements, if you are authorized to sign | One verified US clinician, not a whole practice. Third-party GPTs and connected apps need their own agreements. Improved memory is not covered, and others | [Source](https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians) |
 | **Claude Free, Pro, Max, Ultra and Team** | 🔴&nbsp;No | Not available | Needs an Enterprise plan | [Source](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) |
-| **Claude Enterprise** | 🟡&nbsp;Some&nbsp;plans | Online. The Primary Owner accepts the BAA and turns on HIPAA | Connectors, MCP servers, plugins, Claude in Chrome and Claude for Microsoft 365 are not covered | [Source](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) |
-| **Gemini app and Gemini in Workspace** | 🟡&nbsp;Some&nbsp;plans | Online. A Workspace admin accepts Google's BAA | Gemini in Chrome, third-party add-ons and pre-release features are not covered | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
+| **Claude Enterprise** | 🟡&nbsp;Some&nbsp;plans | Online, if eligible. The Primary Owner accepts the BAA and turns on HIPAA | Turning on HIPAA alone does not cover Claude Code or Cowork. Claude Console, connectors, plugins, Claude in Chrome and most beta features are not covered, and others | [Source](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) · [Limits](https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers) |
+| **Gemini app and Gemini in Workspace** | 🟡&nbsp;Some&nbsp;plans | Online. A Workspace admin accepts Google's BAA | The team plan in Gemini for business, and custom agents in Workspace Studio and Workspace apps, are not covered. Nor are Gemini in Chrome and pre-release features, and others | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) · [Limits](https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub) |
 | **Gemini app switched on as an "Additional Product"** | 🔴&nbsp;No | Use it as a Workspace Core Service instead | Same app, different terms. Check which one your admin turned on | [Source](https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf) |
 | **Gemini app on a personal Google account** | ⚪&nbsp;Unclear | No BAA route published | Every BAA route we found needs Workspace, Cloud Identity or Google Cloud. Keep PHI out | [Source](https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf) |
 | **Gemini Notebook in Workspace (formerly NotebookLM)** | 🔴&nbsp;No | Not available | Google's admin page says it is not covered | [Source](https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub) |
-| **Gemini Notebook for business (Google Cloud)** | 🟡&nbsp;Some&nbsp;plans | Online. Accept the Google Cloud BAA | A different product from the Workspace version above | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
-| **Microsoft 365 Copilot and Copilot Chat (work accounts)** | 🟡&nbsp;Some&nbsp;plans | Included in Microsoft's data protection terms | Web search queries are not covered, so control or turn off web search | [Source](https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection) |
+| **Gemini Notebook for business (Google Cloud)** | 🟡&nbsp;Some&nbsp;plans | Online. Accept the Google Cloud BAA | Not the same product as the Workspace version above. No pre-release features with PHI | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
+| **Microsoft 365 Copilot and Copilot Chat (work accounts)** | 🟡&nbsp;Some&nbsp;plans | Included in Microsoft's data protection terms | Web searches are not covered, so control or turn them off. Agents have their own terms, so check how each one handles your data | [Source](https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection) |
 | **Copilot on a personal account, and Copilot Health** | ⚪&nbsp;Unclear | No BAA route published | Consumer product. Keep PHI out | [Source](https://support.microsoft.com/en-us/microsoft-copilot/copilot-health) |
 | **Perplexity Enterprise and API** | ⚪&nbsp;Unclear | Ask sales | The terms ban PHI unless a BAA is signed. We found no page that says who can get one | [Source](https://www.perplexity.ai/hub/legal/enterprise-terms-of-service) |
 | **Perplexity Free, Pro and Max** | ⚪&nbsp;Unclear | No BAA route published | Consumer product. Keep PHI out | [Source](https://www.perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health) |
-| **Grok apps** | ⚪&nbsp;Unclear | No BAA route found | We could not open xAI's legal pages. Keep PHI out | [Source](https://x.ai/legal/terms-of-service-enterprise) |
+| **Grok apps** | ⚪&nbsp;Unclear | No BAA route found | xAI's BAA request form is for its APIs. We found nothing that covers the apps. Keep PHI out | [Source](https://x.ai/legal/baa) |
 <!-- /table:assistants -->
 
 ## AI models and APIs
@@ -85,20 +88,20 @@ What developers use to build AI into your own software.
 <!-- table:model-platforms -->
 | Tool and plan | BAA? | How you get it | Watch out for | Source |
 |---|---|---|---|---|
-| **OpenAI API** | 🟡&nbsp;Some&nbsp;plans | Online, in organization settings. Needs some API usage history first | Only listed endpoints, and only with Modified Retention on for each project | [Source](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) |
-| **Claude API** | 🟡&nbsp;Some&nbsp;plans | Online in the Claude Console if eligible, otherwise through sales | Batch, Files API, code execution, web fetch, the MCP connector and Managed Agents are not covered | [Source](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) |
-| **Claude through AWS, Google Cloud or Microsoft** | 🟡&nbsp;Some&nbsp;plans | Depends on who runs it | Anthropic's BAA does not cover Claude on Amazon Bedrock or Google-managed Claude. There you need the cloud provider's BAA | [Source](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) |
-| **Amazon Bedrock and Bedrock AgentCore** | 🟢&nbsp;Yes | Online. Accept the BAA in AWS Artifact | Only use HIPAA-eligible AWS services around it | [Source](https://aws.amazon.com/compliance/hipaa-eligible-services-reference/) |
+| **OpenAI API** | 🟡&nbsp;Some&nbsp;plans | Online, in organization settings. Needs some API usage history first | Only listed endpoints, and only with Modified Retention on for each project | [Source](https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai) · [Limits](https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality) |
+| **Claude API** | 🟡&nbsp;Some&nbsp;plans | Online in the Claude Console if eligible, otherwise through sales | Using the Claude Console with PHI is not covered. Nor are Batch, the Files API, code execution, web fetch, the MCP connector, Managed Agents or, by default, newer web search versions. This is a partial list | [Source](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) |
+| **Claude through AWS, Google Cloud or Microsoft** | 🟡&nbsp;Some&nbsp;plans | Depends on who runs it | Anthropic's BAA does not cover Claude on Amazon Bedrock or Google-managed Claude. There you need the cloud provider's. Anthropic's pages differ on other Claude bought through a cloud provider, so confirm in writing | [Source](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) · [Limits](https://support.claude.com/en/articles/15455031-covered-models-under-a-business-associate-agreement-baa) |
+| **Amazon Bedrock and Bedrock AgentCore** | 🟢&nbsp;Yes | Online. Accept the BAA in AWS Artifact | AWS says its new sign-up experience is not designed for regulated workloads, so use the advanced one. Keep PHI to HIPAA-eligible AWS services, without preview features | [Source](https://aws.amazon.com/compliance/hipaa-eligible-services-reference/) · [Limits](https://docs.aws.amazon.com/bedrock/latest/userguide/compliance-validation.html) |
 | **Generative AI on Google Cloud (formerly Vertex AI)** | 🟡&nbsp;Some&nbsp;plans | Online. Accept the Google Cloud BAA | No pre-release features with PHI. The page does not say whether other companies' models are covered | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
-| **Gemini API and Google AI Studio** | ⚪&nbsp;Unclear | No BAA route found | Not the same as Google Cloud. The terms rule out use in clinical practice | [Source](https://aistudio.google.com/docs/terms) |
-| **Azure OpenAI and other models sold by Azure** | 🟢&nbsp;Yes | Included in Microsoft's terms, nothing separate to sign | Web search grounding can send data outside Azure's compliance boundary | [Source](https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3) |
+| **Gemini API and Google AI Studio** | ⚪&nbsp;Unclear | No BAA route found | Google's terms say not to send patient data through it without Google's prior written consent. They also rule out use in clinical practice. Not the same as Google Cloud | [Source](https://developers.google.com/terms) · [Limits](https://aistudio.google.com/docs/terms) |
+| **Azure OpenAI and other models sold by Azure** | 🟢&nbsp;Yes | Included in Microsoft's terms, nothing separate to sign | Web search is a gap: Microsoft's data protection terms, which carry its BAA, do not apply to data sent to Grounding with Bing Custom Search | [Source](https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3) · [Limits](https://learn.microsoft.com/en-us/azure/foundry/agents/how-to/tools/web-overview) |
 | **Microsoft Foundry models from partners and community** | ⚪&nbsp;Unclear | Ask Microsoft and the model provider | Microsoft's list leaves out third-party model providers unless it says otherwise | [Source](https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3) |
 | **Mistral AI** | 🟡&nbsp;Some&nbsp;plans | Request access in its Trust Center | Covers "qualifying services", which it does not define in public | [Source](https://trust.mistral.ai/resources) |
 | **Cohere hosted API and apps** | 🔴&nbsp;No | Not available | The terms ban PHI. Cohere may sign a BAA for custom model projects | [Source](https://trustcenter.cohere.com/) |
-| **Grok API** | 🟡&nbsp;Some&nbsp;plans | By request, with a questionnaire | The page we could open covers voice. Confirm everything else in writing | [Source](https://docs.grok.com/docs/guides/voice) |
-| **Together AI** | 🟢&nbsp;Yes | Through sales | Ask which models and endpoints are covered | [Source](https://www.together.ai/serverless-inference) |
+| **Grok API** | 🟡&nbsp;Some&nbsp;plans | By request, with a questionnaire | PHI may only go through its zero data retention API. Confirm which features are covered in writing | [Source](https://x.ai/legal/faq-enterprise) · [Limits](https://x.ai/legal/terms-of-service-enterprise) |
+| **Together AI** | 🟢&nbsp;Yes | Through sales | Only the HIPAA-compliant setup that sales arranges for you. Ask which models and endpoints it covers | [Source](https://www.together.ai/serverless-inference) |
 | **GroqCloud** | 🟢&nbsp;Yes | Published BAA addendum that you accept or sign | Beta, preview and free services are not covered | [Source](https://console.groq.com/docs/legal/customer-business-associate-addendum) |
-| **Fireworks AI** | 🟢&nbsp;Yes | Through sales | Plan and scope are not published | [Source](https://docs.fireworks.ai/getting-started/glossary) |
+| **Fireworks AI** | 🟢&nbsp;Yes | Through sales | Plan and scope are not published. The Responses API, batch jobs and training store content, so ask about those | [Source](https://docs.fireworks.ai/getting-started/glossary) · [Limits](https://fireworks.ai/solutions/for-enterprise) |
 | **Hugging Face Inference Endpoints** | ⚪&nbsp;Unclear | Ask sales about Enterprise | The only mention we found is a community article, not an official policy | [Forum post](https://huggingface.co/blog/jeffboudier/soc2-iso27001-ai-compliance-guide) |
 | **OpenRouter** | 🔴&nbsp;No | Not available | New data terms start January 10, 2027, so check again | [Source](https://openrouter.ai/blog/insights/governing-team-ai-spend/) |
 <!-- /table:model-platforms -->
@@ -110,16 +113,16 @@ What developers use to build AI into your own software.
 <!-- table:voice -->
 | Tool and plan | BAA? | How you get it | Watch out for | Source |
 |---|---|---|---|---|
-| **Twilio voice, SIP and SMS** | 🟡&nbsp;Some&nbsp;plans | Through sales. Needs Security Edition or Enterprise Edition | Only products on Twilio's HIPAA Eligible Services list | [Source](https://www.twilio.com/en-us/hipaa) |
-| **Twilio AI features, such as Conversation Relay** | 🟡&nbsp;Some&nbsp;plans | Same as above | Most have extra setup rules in Twilio's HIPAA guide | [Source](https://www.twilio.com/en-us/hipaa) |
-| **Telnyx voice, SIP, fax and US messaging** | 🟡&nbsp;Some&nbsp;plans | Through sales. You must meet spending levels it does not publish | WebRTC, video, WhatsApp and non-US messaging are not covered | [Source](https://support.telnyx.com/en/articles/3347891-hipaa-baas-and-the-conduit-exception) |
-| **Telnyx AI assistants** | 🟡&nbsp;Some&nbsp;plans | Same as above | Only engines Telnyx hosts itself. No PHI in prompts | [Source](https://telnyx.com/resources/architecting-hipaa-telnyx) |
-| **Vapi** | 🟡&nbsp;Some&nbsp;plans | Online add-on, $2,000 a month on any plan | Only approved providers. No PHI in prompts or settings | [Source](https://docs.vapi.ai/security-and-privacy/hipaa) |
-| **Retell AI** | 🟢&nbsp;Yes | Online, no extra fee | You still need to check the tools you connect to it | [Source](https://docs.retellai.com/general/compliance) |
+| **Twilio voice, SIP and SMS** | 🟡&nbsp;Some&nbsp;plans | Through sales. Needs Security Edition or Enterprise Edition | Only products on Twilio's eligible list. We did not find WhatsApp, RCS or email on it | [Source](https://www.twilio.com/en-us/hipaa) |
+| **Twilio AI features, such as Conversation Relay** | 🟡&nbsp;Some&nbsp;plans | Same as above | Most have extra setup rules in Twilio's HIPAA guide | [Source](https://www.twilio.com/en-us/hipaa) · [Limits](https://www.twilio.com/content/dam/twilio-com/global/en/other/hipaa/pdf/HIPAA-Eligible-Services.pdf) |
+| **Telnyx voice, SIP, fax and US messaging** | 🟡&nbsp;Some&nbsp;plans | Through sales. You must meet spending levels it does not publish | WebRTC, video, WhatsApp and non-US messaging are not covered, and others. Calls are not encrypted by default | [Source](https://support.telnyx.com/en/articles/3347891-hipaa-baas-and-the-conduit-exception) · [Limits](https://telnyx.com/resources/architecting-hipaa-telnyx) |
+| **Telnyx AI assistants** | 🟡&nbsp;Some&nbsp;plans | Same as above | Third-party engines are not covered, even ones you pick inside Telnyx. If you bring your own engine, you need your own BAA with that provider. No PHI in prompts, and other limits | [Source](https://telnyx.com/resources/architecting-hipaa-telnyx) |
+| **Vapi** | 🟡&nbsp;Some&nbsp;plans | Online add-on, $2,000 a month on any plan | PHI may only go through the call itself, never in prompts, labels or settings. Only approved providers | [Source](https://docs.vapi.ai/security-and-privacy/hipaa) |
+| **Retell AI** | 🟢&nbsp;Yes | Online, no extra fee | The promise not to train on your data is stated only for enterprise customers with a master agreement. Check the tools you connect separately | [Source](https://docs.retellai.com/general/compliance) |
 | **Bland AI** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan | Scope is not published | [Source](https://www.bland.ai/ai-information) |
-| **ElevenLabs agents, text to speech and speech to text** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan, through sales | Zero Retention Mode must be on, with approved AI models only | [Source](https://elevenlabs.io/docs/eleven-agents/legal/hipaa) |
+| **ElevenLabs agents, text to speech and speech to text** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan, through sales | An agent without Zero Retention Mode is not covered. Only approved AI models. The page we could open names agents, so ask about the rest | [Source](https://elevenlabs.io/docs/eleven-agents/legal/hipaa) |
 | **Deepgram** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan | Ask which features are covered | [Source](https://deepgram.com/pricing) |
-| **AssemblyAI speech to text** | 🟢&nbsp;Yes | Its pages differ: online or through sales | Do not assume other products, such as LLM Gateway, are covered | [Source](https://support.assemblyai.com/articles/6377172244-can-you-sign-a-baa) |
+| **AssemblyAI speech to text** | 🟢&nbsp;Yes | Its pages differ: online or through sales | Ask about coverage before sending PHI to its text to speech. Do not assume other products, such as LLM Gateway, are covered | [Source](https://support.assemblyai.com/articles/6377172244-can-you-sign-a-baa) · [Limits](https://www.assemblyai.com/solutions/voice-agents-healthcare) |
 | **LiveKit Cloud** | 🟡&nbsp;Some&nbsp;plans | Scale plan (from $500 a month) or Enterprise | For hosted AI models, only those on its list are covered | [Source](https://livekit.com/legal/hipaa) |
 | **Cartesia** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan | Ask which features are covered | [Source](https://www.cartesia.ai/learn/cartesia-managed-agents) |
 <!-- /table:voice -->
@@ -130,9 +133,9 @@ What developers use to build AI into your own software.
 | Tool and plan | BAA? | How you get it | Watch out for | Source |
 |---|---|---|---|---|
 | **Zoom and its AI features** | 🟡&nbsp;Some&nbsp;plans | Pro plan at checkout. Business and above through sales | Some AI features may be turned off, and Zoom does not list which | [Source](https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0067751) |
-| **Otter.ai** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan with the HIPAA add-on | Signing steps are not public | [Source](https://otter.ai/pricing) |
-| **Fireflies** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan with Private Storage | Both the storage setting and the signed BAA are needed | [Source](https://guide.fireflies.ai/articles/3704059205-set-up-hipaa-compliance-for-your-workspace) |
-| **Intercom and its Fin AI agent** | 🟡&nbsp;Some&nbsp;plans | Expert plan | Covers all Intercom products, but not the other tools you connect | [Source](https://www.intercom.com/help/en/articles/8827723-contacts-faqs) |
+| **Otter.ai** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan with the HIPAA add-on. Ask your account manager to start the BAA | Turn off public and link sharing. Its notetaker can join and record meetings by itself, so control that too | [Source](https://help.otter.ai/hc/en-us/articles/33975072019991-HIPAA-Otter-ai) |
+| **Fireflies** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan with Private Storage | Needs both the storage setting and the signed BAA. Downgrading or changing storage switches HIPAA off at once | [Source](https://guide.fireflies.ai/articles/3704059205-set-up-hipaa-compliance-for-your-workspace) |
+| **Intercom and its Fin AI agent** | 🟡&nbsp;Some&nbsp;plans | Expert plan | Covers all Intercom products. Check any other tools you connect separately | [Source](https://www.intercom.com/help/en/articles/8827723-contacts-faqs) |
 | **Zapier** | 🔴&nbsp;No | Not available | Zapier says PHI is not supported | [Source](https://zapier.com/legal/data-privacy) |
 | **Make** | ⚪&nbsp;Unclear | Ask in writing | We found only forum posts, and no offer of a BAA | [Forum post](https://community.make.com/t/sign-baa-for-hipaa-compliance/62960) |
 | **n8n Cloud** | ⚪&nbsp;Unclear | Ask in writing | A January 2026 forum reply says there is no BAA. Running n8n on your own covered hosting is a different setup | [Forum post](https://community.n8n.io/t/baa-agreement-for-n8n-cloud/219805) |
@@ -143,20 +146,20 @@ What developers use to build AI into your own software.
 <!-- table:hosting-data -->
 | Tool and plan | BAA? | How you get it | Watch out for | Source |
 |---|---|---|---|---|
-| **Amazon Web Services** | 🟢&nbsp;Yes | Online. Accept the BAA in AWS Artifact | PHI only in services on the HIPAA-eligible list | [Source](https://aws.amazon.com/compliance/hipaa-compliance/) |
-| **Google Cloud** | 🟢&nbsp;Yes | Online. Accept the BAA | Covered products only, no pre-release features | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
+| **Amazon Web Services** | 🟢&nbsp;Yes | Online. Accept the BAA in AWS Artifact | AWS says its new sign-up experience is not designed for regulated workloads, so use the advanced one. PHI only in services on the HIPAA-eligible list, which leaves out some of their features | [Source](https://aws.amazon.com/compliance/hipaa-compliance/) · [Limits](https://docs.aws.amazon.com/bedrock/latest/userguide/compliance-validation.html) |
+| **Google Cloud** | 🟢&nbsp;Yes | Online. Accept the BAA | Covered products only, no pre-release features. Gemini for business is listed, but not versions with Gemini agent, and there are other limits | [Source](https://docs.cloud.google.com/docs/security/compliance/hipaa) |
 | **Microsoft Azure** | 🟢&nbsp;Yes | Included in Microsoft's terms | Only services ticked "HIPAA BAA" in Microsoft's scope list | [Source](https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us) |
-| **Cloudflare** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan | Workers AI, AI Gateway and Vectorize are on its list | [Source](https://www.cloudflare.com/trust-hub/compliance-resources/hipaa/) |
-| **Vercel** | 🟡&nbsp;Some&nbsp;plans | Pro with the $350 a month add-on, or Enterprise | AI Gateway coverage is not clear, so ask | [Source](https://vercel.com/docs/security/compliance) |
-| **Supabase** | 🟡&nbsp;Some&nbsp;plans | Team plan or higher, plus the HIPAA add-on | Some security settings are required | [Source](https://supabase.com/docs/guides/deployment/shared-responsibility-model) |
-| **Render** | 🟡&nbsp;Some&nbsp;plans | Scale or Enterprise plan, plus 20% on usage | Cannot be undone. Keep PHI out of logs and static sites | [Source](https://render.com/docs/hipaa-compliance) |
-| **Railway** | 🟡&nbsp;Some&nbsp;plans | Add-on with a minimum monthly spend | The amount is not published | [Source](https://docs.railway.com/enterprise/compliance) |
-| **Fly.io** | 🟢&nbsp;Yes | Online, free for every organization | Keep PHI out of logs and support tickets. Tigris storage needs its own BAA | [Source](https://fly.io/legal/security-questionnaire/) |
-| **DigitalOcean** | 🟢&nbsp;Yes | Ask for the BAA | Only its Covered Products. Managed databases were not on the list we saw, dated July 2024 | [Source](https://www.digitalocean.com/blog/host-ephi-on-select-digitalocean-products) |
-| **Databricks on AWS** | 🟡&nbsp;Some&nbsp;plans | Compliance security profile and an active BAA | Check the list of supported preview features | [Source](https://docs.databricks.com/aws/en/security/privacy/hipaa) |
+| **Cloudflare** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan | Its public service list, which includes Workers AI and AI Gateway, shows what an audit checked, not what the BAA covers. Ask which services your BAA names | [Source](https://www.cloudflare.com/trust-hub/compliance-resources/hipaa/) |
+| **Vercel** | 🟡&nbsp;Some&nbsp;plans | Pro with the $350 a month add-on, or Enterprise | Databases and storage from other companies need their own BAA. AI Gateway is not on its list of covered core services, so ask | [Source](https://vercel.com/docs/security/compliance) · [Limits](https://vercel.com/kb/guide/hipaa-compliance-guide-vercel) |
+| **Supabase** | 🟡&nbsp;Some&nbsp;plans | Team plan or higher, plus the HIPAA add-on | Mark each project as a HIPAA project and turn on the required settings. No PHI in public storage buckets. Self-hosted Supabase does not come with these controls | [Source](https://supabase.com/docs/guides/deployment/shared-responsibility-model) |
+| **Render** | 🟡&nbsp;Some&nbsp;plans | Scale or Enterprise plan, plus 20% on usage | No PHI in logs, build files, static sites or resource names. Only the one workspace you name is covered, and it cannot be undone | [Source](https://render.com/docs/hipaa-compliance) |
+| **Railway** | 🟡&nbsp;Some&nbsp;plans | Add-on with a minimum spend of $1,000 a month | Its public pages do not say which features are covered, so ask | [Source](https://docs.railway.com/enterprise/compliance) · [Limits](https://railway.com/pricing) |
+| **Fly.io** | 🟢&nbsp;Yes | Online, free for every organization | Tigris storage buckets need their own BAA, and Upstash Redis is not covered. No PHI in logs, container images or support tickets | [Source](https://fly.io/legal/security-questionnaire/) |
+| **DigitalOcean** | 🟢&nbsp;Yes | Ask for the BAA | Only its Covered Products. Managed databases were not included as of July 2024. Confirm its AI features separately | [Source](https://www.digitalocean.com/blog/host-ephi-on-select-digitalocean-products) · [Limits](https://www.digitalocean.com/security/shared-responsibility-model-managed-databases) |
+| **Databricks on AWS** | 🟡&nbsp;Some&nbsp;plans | Compliance security profile and an active BAA | No PHI in preview features, except those on its supported list. Every workspace that handles PHI needs the security profile on | [Source](https://docs.databricks.com/aws/en/security/privacy/hipaa) |
 | **Snowflake** | 🟡&nbsp;Some&nbsp;plans | Business Critical edition or higher | Its edition page does not say whether Cortex AI is covered | [Source](https://docs.snowflake.com/en/user-guide/intro-editions) |
-| **MongoDB Atlas** | 🟢&nbsp;Yes | Included for pay-as-you-go accounts | If you pay by invoice under an order form, you must ask for it | [Source](https://www.mongodb.com/products/platform/trust/hipaa) |
-| **Pinecone** | 🟡&nbsp;Some&nbsp;plans | Standard plan with the $190 a month add-on (6-month minimum), or Enterprise | You must turn on audit logs | [Source](https://docs.pinecone.io/guides/manage-cost/understanding-cost) |
+| **MongoDB Atlas** | 🟢&nbsp;Yes | Included for pay-as-you-go accounts | Beta and preview features are not covered. If you pay by invoice under an order form, you must ask for the BAA | [Source](https://www.mongodb.com/products/platform/trust/hipaa) |
+| **Pinecone** | 🟡&nbsp;Some&nbsp;plans | Standard plan with the $190 a month add-on (6-month minimum), or Enterprise | You must set up audit logs. The pages we read do not list what is left out, so ask | [Source](https://docs.pinecone.io/guides/manage-cost/understanding-cost) |
 <!-- /table:hosting-data -->
 
 ## Coding and monitoring tools
@@ -167,15 +170,15 @@ Patient data ends up here by accident: a real record pasted into a prompt, or a 
 | Tool and plan | BAA? | How you get it | Watch out for | Source |
 |---|---|---|---|---|
 | **GitHub, including Copilot** | 🔴&nbsp;No | Not available | Microsoft's BAA does not apply to GitHub. We read this as including Copilot | [Source](https://ghec.github.trust.page/faq) |
-| **Cursor (docs now say "Grok Build")** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan, through sales | Only eligible services and models | [Source](https://docs.grok.com/build/agents-window/enterprise/baa) |
-| **Claude Code** | 🟡&nbsp;Some&nbsp;plans | Claude Enterprise with the separate HIPAA configuration applied | VS Code and JetBrains extensions are not covered. Turning on HIPAA alone is not enough | [Source](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) |
+| **Cursor (docs now say "Grok Build")** | 🟡&nbsp;Some&nbsp;plans | Enterprise plan, through sales | Privacy Mode must be on and locked for the whole organization. Outside services and integrations are not automatically covered. Only eligible services and models | [Source](https://docs.grok.com/build/agents-window/enterprise/baa) |
+| **Claude Code** | 🟡&nbsp;Some&nbsp;plans | Claude Enterprise with HIPAA on, plus a second HIPAA configuration. One Anthropic page says that step needs an Anthropic account team, another doesn't, so ask. Approved zero data retention is another route | Not covered in VS Code or JetBrains, or when run through Amazon Bedrock, Google Cloud, Microsoft Foundry or an AI gateway, and others | [Source](https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans) · [Limits](https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers) |
 | **Sentry** | 🟡&nbsp;Some&nbsp;plans | Business plan or higher | Scrub PHI from error reports anyway | [Source](https://docs.sentry.io/security-legal-pii/security/terms.md) |
-| **Datadog** | 🟢&nbsp;Yes | Through your account team | Only services on its eligible lists | [Source](https://www.datadoghq.com/legal/hipaa-eligible-services/) |
+| **Datadog** | 🟢&nbsp;Yes | Through your account team | Only services on its eligible lists. Anything else must not process PHI | [Source](https://www.datadoghq.com/legal/hipaa-eligible-services/) |
 <!-- /table:coding-monitoring -->
 
 **The safest setup for coding tools is to keep real patient data away from them.** Develop with made-up records, and strip patient details from logs before they leave your system.
 
-**Want the data?** Everything above is in [`data/vendors.json`](data/vendors.json), including the sentence we relied on for each row.
+**Want the data?** Everything above is in [`data/vendors.json`](data/vendors.json), including the sentences we relied on.
 
 ---
 
@@ -270,8 +273,11 @@ That tells you nothing about the vendor. Send them the [questions above](#questi
 ## How we check
 
 - We read what each vendor publishes: help pages, legal terms and trust centers. We don't see private contracts, so your agreement may say more or less than this list.
-- Each row keeps the sentence we relied on, where we found one, and the date we checked it.
-- A script opens the pages again and flags any where that sentence has gone. PDFs and pages that need a browser are opened by hand.
+- The data keeps the sentence we relied on for each row, where we found one, the wording behind the main limits, and the date we checked it.
+- For every row marked yes or some plans, we reread the pages we could open looking only for what they leave out. The rows show the limits that matter most, not all of them.
+- A script opens the pages again and flags any where those sentences have gone. PDFs and pages that need a browser are checked by hand.
+- **The script can't notice a new exclusion.** It only confirms that the words we quoted are still there. If a vendor adds a limit to the same page, the script still passes. Only a person rereading the page will catch it.
+- We couldn't open some pages in our latest check: Perplexity's terms and help pages, Microsoft's Azure audit scope document, and the Cursor, Groq and ElevenLabs trust centers. The Perplexity rows and the two Azure model rows rest partly on an earlier reading.
 - When official pages disagree, or we can't find a clear answer, we mark the row or say so next to it.
 - No vendor pays to be listed, and the order isn't a ranking.
 

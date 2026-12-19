@@ -16,9 +16,9 @@ We don't use blog roundups, sales emails or screenshots as proof. If the only so
 
 ## Editing the list yourself
 
-1. Edit `data/vendors.json`. Copy an existing entry to get the fields right, and set `last_checked` to today.
+1. Edit `data/vendors.json`. Copy an existing entry to get the fields right, and set `last_checked` to today. Put the wording for anything the BAA leaves out in `exclusions`, with its page in `sources` too.
 2. Run `python3 scripts/build_readme.py` to rebuild the tables in the README. Don't edit the tables by hand.
-3. Run `python3 scripts/check_sources.py` to confirm the quotes are still on the vendors' pages.
+3. Run `python3 scripts/check_sources.py` to confirm the quotes are still on the vendors' pages. It can't spot a new exclusion, so reread the page yourself.
 4. Open a pull request.
 
 `baa` is one of:

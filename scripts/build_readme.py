@@ -30,10 +30,16 @@ def table(rows):
              "|---|---|---|---|---|"]
     for row in rows:
         label = "Forum post" if row["source_type"] == "forum" else "Source"
+        links = f"[{label}]({row['sources'][0]})"
+        # Put the exclusion readers most need first in the data. Link its page
+        # too when it isn't the main source.
+        limits = [item["source"] for item in row.get("exclusions", [])]
+        if limits and limits[0] != row["sources"][0]:
+            links += f" · [Limits]({limits[0]})"
         lines.append(
             f"| **{cell(row['product'])}** | {STATUS[row['baa']].replace(' ', '&nbsp;')} "
             f"| {cell(row['how_to_get_it'])} | {cell(row['watch_out_for'])} "
-            f"| [{label}]({row['sources'][0]}) |")
+            f"| {links} |")
     return "\n".join(lines)
 
 
@@ -43,6 +49,9 @@ def main():
         missing = [key for key in REQUIRED if not row.get(key)]
         if missing or row["baa"] not in STATUS:
             sys.exit(f"Bad entry {row.get('product')}: {missing or row['baa']}")
+        for item in row.get("exclusions", []):
+            if not item.get("quote") or item.get("source") not in row["sources"]:
+                sys.exit(f"Bad exclusion in {row['product']}: {item}")
 
     path = ROOT / "README.md"
     old = new = path.read_text()
