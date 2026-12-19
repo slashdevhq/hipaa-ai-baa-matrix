@@ -1,4 +1,4 @@
-<a href="https://slashdev.io/hipaa-compliant-ai"><img src="assets/banner.jpg" alt="Which AI vendors sign a HIPAA BAA? What each one covers, what it leaves out, and a link to the vendor's own page. By Slashdev" width="100%"></a>
+<a href="https://slashdev.io/healthcare/hipaa-compliant-software-baa"><img src="assets/banner.jpg" alt="Which AI vendors sign a HIPAA BAA? What each one covers, what it leaves out, and a link to the vendor's own page. By Slashdev" width="100%"></a>
 
 # HIPAA BAA list: which AI vendors will sign one?
 
