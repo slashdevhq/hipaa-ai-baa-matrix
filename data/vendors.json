@@ -37,7 +37,7 @@
     "product": "ChatGPT Enterprise and Edu",
     "baa": "some-plans",
     "how_to_get_it": "Through sales, with the Regulated Workspace",
-    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
+    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official medical or billing records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
     "quote": "For a BAA for a sales-managed ChatGPT Enterprise or Edu account, contact sales.",
     "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
     "exclusions": [
@@ -83,7 +83,7 @@
     "product": "ChatGPT for Healthcare",
     "baa": "yes",
     "how_to_get_it": "Through sales or AWS Marketplace",
-    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
+    "watch_out_for": "Improved memory, early access features, cloud browser use and tasks triggered by connected apps are not covered, and others. Do not keep patients' official medical or billing records in it (HIPAA calls these a \"designated record set\"). OpenAI's pages disagree on Codex Cloud, so ask",
     "quote": "Availability of a Business Associate Agreement (BAA) with OpenAI",
     "quote_source": "https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare",
     "exclusions": [
@@ -129,7 +129,7 @@
     "product": "ChatGPT for Clinicians",
     "baa": "some-plans",
     "how_to_get_it": "Online, in Settings > Agreements, if you are authorized to sign",
-    "watch_out_for": "One verified US clinician, not a whole practice. Improved memory and early access features are not covered, and others. Third-party GPTs and connected apps need their own agreements. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\")",
+    "watch_out_for": "One verified US clinician, not a whole practice. Improved memory and early access features are not covered, and others. Third-party GPTs and connected apps need their own agreements. Do not keep patients' official medical or billing records in it (HIPAA calls these a \"designated record set\")",
     "quote": "Eligible individual clinicians can review and sign a Business Associate Agreement (BAA).",
     "quote_source": "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians",
     "exclusions": [
@@ -414,7 +414,7 @@
     "product": "OpenAI API",
     "baa": "some-plans",
     "how_to_get_it": "Online, in organization settings. Needs some API usage history first",
-    "watch_out_for": "Only listed endpoints, and only with Modified Retention on for each project. Do not keep patients' official records in it (HIPAA calls these a \"designated record set\")",
+    "watch_out_for": "Only listed endpoints, and only with Modified Retention on for each project. Do not keep patients' official medical or billing records in it (HIPAA calls these a \"designated record set\")",
     "quote": "Self-serve enrollment requires an established history of API usage.",
     "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
     "exclusions": [
@@ -540,7 +540,7 @@
   {
     "category": "model-platforms",
     "vendor": "Google",
-    "product": "Generative AI on Google Cloud (formerly Vertex AI)",
+    "product": "Gemini and generative AI on Google Cloud (formerly Vertex AI)",
     "baa": "some-plans",
     "how_to_get_it": "Online. Accept the Google Cloud BAA",
     "watch_out_for": "No pre-release features with PHI. The page does not say whether other companies' models are covered",
@@ -565,7 +565,7 @@
     "product": "Gemini API and Google AI Studio",
     "baa": "no",
     "how_to_get_it": "Not allowed without Google's prior written consent",
-    "watch_out_for": "Google's terms ban sending patient data through it unless Google has agreed in writing first. They also rule out use in clinical practice. Not the same as Google Cloud",
+    "watch_out_for": "Google's terms ban sending patient data through it unless Google has agreed in writing first. They also rule out use in clinical practice. Not the same as the Gemini app, Gemini in Workspace or Gemini on Google Cloud",
     "quote": "you will not use the APIs for any purpose or in any manner involving transmitting protected health information to Google unless you have received prior written consent to such use from Google.",
     "quote_source": "https://developers.google.com/terms",
     "exclusions": [
@@ -959,7 +959,7 @@
     "product": "ElevenLabs agents, text to speech and speech to text",
     "baa": "some-plans",
     "how_to_get_it": "Enterprise plan, through sales",
-    "watch_out_for": "The speech APIs and agents are covered only with Zero Retention Mode on. For agents, the BAA covers the conversation only, so keep PHI out of prompts and other settings. Agents may only use approved AI models",
+    "watch_out_for": "The speech APIs and agents are covered only with Zero Retention Mode on. For agents, the BAA covers the conversation only, so keep PHI out of prompts and other settings. Agents may only use approved AI models, or your own if you have a BAA with its provider and ElevenLabs turns it on",
     "quote": "BAAs are only available to enterprise customers.",
     "quote_source": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa",
     "exclusions": [
@@ -1611,7 +1611,7 @@
     "product": "Claude Code",
     "baa": "some-plans",
     "how_to_get_it": "Claude Enterprise with HIPAA on, plus a second HIPAA setting for Claude Code. You may need an Anthropic account team to turn that on",
-    "watch_out_for": "Not covered in VS Code or JetBrains, or when run through Amazon Bedrock, Google Cloud, Microsoft Foundry or an AI gateway, and others",
+    "watch_out_for": "Approved zero data retention is another route. Not covered in VS Code or JetBrains, or when run through Amazon Bedrock, Google Cloud, Microsoft Foundry or an AI gateway, and others",
     "quote": "Enabling HIPAA alone doesn't bring Claude Code or Cowork under your BAA.",
     "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
     "exclusions": [
