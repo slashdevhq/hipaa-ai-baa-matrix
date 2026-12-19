@@ -287,11 +287,9 @@ That tells you nothing about the vendor. Send them the [questions above](#questi
 
 | If you need | Start here |
 |---|---|
-| Private AI that can work with patient data | [HIPAA-compliant AI](https://slashdev.io/hipaa-compliant-ai) |
-| Reports and tools on top of your EHR | [EHR integrations](https://slashdev.io/ehr-integrations) |
-| A patient or clinician app | [Healthcare app development](https://slashdev.io/healthcare-app-development) |
-| An AI agent for calls, intake or scheduling | [AI agent development](https://slashdev.io/ai-agent-development) |
-| A security check on an app built with AI tools | [AI code security audit](https://slashdev.io/ai-code-security-audit) |
+| Private AI that can work with patient data | [HIPAA software and BAAs](https://slashdev.io/healthcare/hipaa-compliant-software-baa) |
+| Reports and tools on top of your EHR | [Connecting eClinicalWorks, athenahealth and NextGen](https://slashdev.io/healthcare/ehr-integration-ecw-athenahealth-nextgen) |
+| A patient or clinician app | [Building a first version](https://slashdev.io/healthcare/healthcare-mvp-development) |
 
 See how it works for a real practice in the [Blue Sky MD case study](https://slashdev.io/our-portfolio/blue-sky-md), read our free report, [AI in Healthcare 2026](https://slashdev.io/ai-in-healthcare-2026), or **[book a call](https://slashdev.io/book)**.
 
