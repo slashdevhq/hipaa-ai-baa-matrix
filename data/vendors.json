@@ -1,0 +1,1147 @@
+[
+  {
+    "category": "assistants",
+    "vendor": "OpenAI",
+    "product": "ChatGPT Free, Plus and Pro",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "OpenAI says these plans may not be used with PHI",
+    "quote": "ChatGPT services for consumers (e.g., Free, Plus, Pro) and ChatGPT Business are not Eligible Services.",
+    "quote_source": "https://cdn.openai.com/osa/baa-hipaa-guide.pdf",
+    "sources": [
+      "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "assistants",
+    "vendor": "OpenAI",
+    "product": "ChatGPT Business",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "Paying per seat does not change this",
+    "quote": "We do not offer a BAA for ChatGPT Business.",
+    "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+    "sources": [
+      "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+      "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "OpenAI",
+    "product": "ChatGPT Enterprise and Edu",
+    "baa": "some-plans",
+    "how_to_get_it": "Through sales, with the Regulated Workspace",
+    "watch_out_for": "Only listed features. Improved memory is not covered, and connected apps need their own review. OpenAI's pages disagree on Codex Cloud, so ask",
+    "quote": "For a BAA for a sales-managed ChatGPT Enterprise or Edu account, contact sales.",
+    "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+    "sources": [
+      "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality",
+      "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "OpenAI",
+    "product": "ChatGPT for Healthcare",
+    "baa": "yes",
+    "how_to_get_it": "Through sales or AWS Marketplace",
+    "watch_out_for": "Only the features on OpenAI's eligible list",
+    "quote": "Availability of a Business Associate Agreement (BAA) with OpenAI",
+    "quote_source": "https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare",
+    "sources": [
+      "https://help.openai.com/en/articles/20001046-chatgpt-for-healthcare",
+      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "OpenAI",
+    "product": "ChatGPT for Clinicians",
+    "baa": "some-plans",
+    "how_to_get_it": "Online, in Settings > Agreements",
+    "watch_out_for": "One verified US clinician, not a whole practice. The person signing must be authorized to sign",
+    "quote": "Eligible individual clinicians can review and sign a Business Associate Agreement (BAA).",
+    "quote_source": "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians",
+    "sources": [
+      "https://help.openai.com/en/articles/20001202-chatgpt-for-clinicians",
+      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Anthropic",
+    "product": "Claude Free, Pro, Max, Ultra and Team",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "Needs an Enterprise plan",
+    "quote": "Team plans and individual plans (Free, Pro, Max, and Ultra) can't enable HIPAA.",
+    "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+    "sources": [
+      "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+      "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Anthropic",
+    "product": "Claude Enterprise",
+    "baa": "some-plans",
+    "how_to_get_it": "Online. The Primary Owner accepts the BAA and turns on HIPAA",
+    "watch_out_for": "Connectors, MCP servers, plugins, Claude in Chrome and Claude for Microsoft 365 are not covered",
+    "quote": "Only the Primary Owner of the organization can accept the BAA and enable HIPAA.",
+    "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+    "sources": [
+      "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+      "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers",
+      "https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Google",
+    "product": "Gemini app and Gemini in Workspace",
+    "baa": "some-plans",
+    "how_to_get_it": "Online. A Workspace admin accepts Google's BAA",
+    "watch_out_for": "Gemini in Chrome, third-party add-ons and pre-release features are not covered",
+    "quote": "Gemini App (excluding Gemini in Google Chrome)",
+    "quote_source": "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+    "sources": [
+      "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+      "https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf",
+      "https://knowledge.workspace.google.com/admin/compliance/hipaa-compliance-with-google-workspace-and-cloud-identity",
+      "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Google",
+    "product": "Gemini app switched on as an \"Additional Product\"",
+    "baa": "no",
+    "how_to_get_it": "Use it as a Workspace Core Service instead",
+    "watch_out_for": "Same app, different terms. Check which one your admin turned on",
+    "quote": "Access to Gemini app as an Additional Product is not HIPAA compliant",
+    "quote_source": "https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf",
+    "sources": [
+      "https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Google",
+    "product": "Gemini app on a personal Google account",
+    "baa": "unclear",
+    "how_to_get_it": "No BAA route published",
+    "watch_out_for": "Every BAA route we found needs Workspace, Cloud Identity or Google Cloud. Keep PHI out",
+    "quote": "PHI is not permitted in other Non-Core Services offered by Google",
+    "quote_source": "https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf",
+    "sources": [
+      "https://services.google.com/fh/files/misc/gsuite_cloud_identity_hipaa_implementation_guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Google",
+    "product": "Gemini Notebook in Workspace (formerly NotebookLM)",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "Google's admin page says it is not covered",
+    "quote": "is not covered by the Google Business Associate Agreement (BAA) for HIPAA compliance",
+    "quote_source": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
+    "sources": [
+      "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
+      "https://docs.cloud.google.com/docs/security/compliance/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Google",
+    "product": "Gemini Notebook for business (Google Cloud)",
+    "baa": "some-plans",
+    "how_to_get_it": "Online. Accept the Google Cloud BAA",
+    "watch_out_for": "A different product from the Workspace version above",
+    "quote": "Gemini Notebook for business (formerly Gemini Notebook Enterprise)",
+    "quote_source": "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+    "sources": [
+      "https://docs.cloud.google.com/docs/security/compliance/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Microsoft",
+    "product": "Microsoft 365 Copilot and Copilot Chat (work accounts)",
+    "baa": "some-plans",
+    "how_to_get_it": "Included in Microsoft's data protection terms",
+    "watch_out_for": "Web search queries are not covered, so control or turn off web search",
+    "quote": "HIPAA compliance doesn't apply to web search queries",
+    "quote_source": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+    "sources": [
+      "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
+      "https://learn.microsoft.com/en-us/compliance/regulatory/offering-hipaa-hitech"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Microsoft",
+    "product": "Copilot on a personal account, and Copilot Health",
+    "baa": "unclear",
+    "how_to_get_it": "No BAA route published",
+    "watch_out_for": "Consumer product. Keep PHI out",
+    "quote": "HIPAA does not apply to most direct-to-consumer wellness products.",
+    "quote_source": "https://support.microsoft.com/en-us/microsoft-copilot/copilot-health",
+    "sources": [
+      "https://support.microsoft.com/en-us/microsoft-copilot/copilot-health"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Perplexity",
+    "product": "Perplexity Enterprise and API",
+    "baa": "unclear",
+    "how_to_get_it": "Ask sales",
+    "watch_out_for": "The terms ban PHI unless a BAA is signed. We found no page that says who can get one",
+    "quote": "unless Customer and Perplexity have executed a Business Associate Agreement",
+    "quote_source": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+    "sources": [
+      "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+      "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "assistants",
+    "vendor": "Perplexity",
+    "product": "Perplexity Free, Pro and Max",
+    "baa": "unclear",
+    "how_to_get_it": "No BAA route published",
+    "watch_out_for": "Consumer product. Keep PHI out",
+    "quote": "HIPAA does not apply to consumer health products like Perplexity Health.",
+    "quote_source": "https://www.perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health",
+    "sources": [
+      "https://www.perplexity.ai/help-center/en/articles/14035438-what-is-perplexity-health"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "assistants",
+    "vendor": "xAI",
+    "product": "Grok apps",
+    "baa": "unclear",
+    "how_to_get_it": "No BAA route found",
+    "watch_out_for": "We could not open xAI's legal pages. Keep PHI out",
+    "quote": null,
+    "quote_source": null,
+    "sources": [
+      "https://x.ai/legal/terms-of-service-enterprise"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "OpenAI",
+    "product": "OpenAI API",
+    "baa": "some-plans",
+    "how_to_get_it": "Online, in organization settings. Needs some API usage history first",
+    "watch_out_for": "Only listed endpoints, and only with Modified Retention on for each project",
+    "quote": "Self-serve enrollment requires an established history of API usage.",
+    "quote_source": "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+    "sources": [
+      "https://help.openai.com/en/articles/8660679-how-can-i-get-a-business-associate-agreement-baa-with-openai",
+      "https://help.openai.com/en/articles/20001069-hipaa-eligible-products-and-functionality",
+      "https://cdn.openai.com/osa/baa-hipaa-guide.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Anthropic",
+    "product": "Claude API",
+    "baa": "some-plans",
+    "how_to_get_it": "Online in the Claude Console if eligible, otherwise through sales",
+    "watch_out_for": "Batch, Files API, code execution, web fetch, the MCP connector and Managed Agents are not covered",
+    "quote": "Eligible organizations can review and execute the BAA and enable HIPAA readiness directly",
+    "quote_source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+    "sources": [
+      "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+      "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers",
+      "https://support.claude.com/en/articles/15455031-covered-models-under-a-business-associate-agreement-baa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Anthropic",
+    "product": "Claude through AWS, Google Cloud or Microsoft",
+    "baa": "some-plans",
+    "how_to_get_it": "Depends on who runs it",
+    "watch_out_for": "Anthropic's BAA does not cover Claude on Amazon Bedrock or Google-managed Claude. There you need the cloud provider's BAA",
+    "quote": "HIPAA readiness applies to the eligible features that Claude Platform on AWS supports.",
+    "quote_source": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+    "sources": [
+      "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+      "https://privacy.claude.com/en/articles/8114513-business-associate-agreements-baa-for-commercial-customers"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "AWS",
+    "product": "Amazon Bedrock and Bedrock AgentCore",
+    "baa": "yes",
+    "how_to_get_it": "Online. Accept the BAA in AWS Artifact",
+    "watch_out_for": "Only use HIPAA-eligible AWS services around it",
+    "quote": "without first entering into an AWS business associate agreement",
+    "quote_source": "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+    "sources": [
+      "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/",
+      "https://aws.amazon.com/compliance/hipaa-compliance/",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/compliance-validation.html"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Google",
+    "product": "Generative AI on Google Cloud (formerly Vertex AI)",
+    "baa": "some-plans",
+    "how_to_get_it": "Online. Accept the Google Cloud BAA",
+    "watch_out_for": "No pre-release features with PHI. The page does not say whether other companies' models are covered",
+    "quote": "Generative AI in Gemini platform (formerly Generative AI on Gemini Enterprise Agent Platform)",
+    "quote_source": "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+    "sources": [
+      "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+      "https://cloud.google.com/terms/hipaa-baa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Google",
+    "product": "Gemini API and Google AI Studio",
+    "baa": "unclear",
+    "how_to_get_it": "No BAA route found",
+    "watch_out_for": "Not the same as Google Cloud. The terms rule out use in clinical practice",
+    "quote": "You may not use the Services in clinical practice, to provide medical advice",
+    "quote_source": "https://aistudio.google.com/docs/terms",
+    "sources": [
+      "https://aistudio.google.com/docs/terms",
+      "https://developers.google.com/terms"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Microsoft",
+    "product": "Azure OpenAI and other models sold by Azure",
+    "baa": "yes",
+    "how_to_get_it": "Included in Microsoft's terms, nothing separate to sign",
+    "watch_out_for": "Web search grounding can send data outside Azure's compliance boundary",
+    "quote": "the scope of certification for Microsoft Foundry Models is limited to Foundry Models sold by Azure",
+    "quote_source": "https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3",
+    "sources": [
+      "https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3",
+      "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+      "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Microsoft",
+    "product": "Microsoft Foundry models from partners and community",
+    "baa": "unclear",
+    "how_to_get_it": "Ask Microsoft and the model provider",
+    "watch_out_for": "Microsoft's list leaves out third-party model providers unless it says otherwise",
+    "quote": "All components operated by third-party model providers, and externally managed APIs or services, are excluded from scope unless explicitly stated otherwise.",
+    "quote_source": "https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3",
+    "sources": [
+      "https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3",
+      "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-from-partners"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Mistral AI",
+    "product": "Mistral AI",
+    "baa": "some-plans",
+    "how_to_get_it": "Request access in its Trust Center",
+    "watch_out_for": "Covers \"qualifying services\", which it does not define in public",
+    "quote": "by offering a Business Associate Agreement (BAA) for qualifying services",
+    "quote_source": "https://trust.mistral.ai/resources",
+    "sources": [
+      "https://trust.mistral.ai/resources",
+      "https://trust.mistral.ai/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Cohere",
+    "product": "Cohere hosted API and apps",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "The terms ban PHI. Cohere may sign a BAA for custom model projects",
+    "quote": "It does not cover Cohere hosted products and applications",
+    "quote_source": "https://trustcenter.cohere.com/",
+    "sources": [
+      "https://trustcenter.cohere.com/",
+      "https://cohere.com/saas-agreement",
+      "https://cohere.com/blog/hipaa-business-associate-agreements-for-custom-model-development"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "xAI",
+    "product": "Grok API",
+    "baa": "some-plans",
+    "how_to_get_it": "By request, with a questionnaire",
+    "watch_out_for": "The page we could open covers voice. Confirm everything else in writing",
+    "quote": "BAA available for healthcare applications handling PHI",
+    "quote_source": "https://docs.grok.com/docs/guides/voice",
+    "sources": [
+      "https://docs.grok.com/docs/guides/voice",
+      "https://x.ai/legal/terms-of-service-enterprise",
+      "https://x.ai/legal/faq-enterprise",
+      "https://x.ai/legal/baa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Together AI",
+    "product": "Together AI",
+    "baa": "yes",
+    "how_to_get_it": "Through sales",
+    "watch_out_for": "Ask which models and endpoints are covered",
+    "quote": "HIPAA workloads are supported with a BAA.",
+    "quote_source": "https://www.together.ai/serverless-inference",
+    "sources": [
+      "https://www.together.ai/serverless-inference"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Groq",
+    "product": "GroqCloud",
+    "baa": "yes",
+    "how_to_get_it": "Published BAA addendum that you accept or sign",
+    "watch_out_for": "Beta, preview and free services are not covered",
+    "quote": "This BAA will be effective on the date it is signed or accepted by the Customer.",
+    "quote_source": "https://console.groq.com/docs/legal/customer-business-associate-addendum",
+    "sources": [
+      "https://console.groq.com/docs/legal/customer-business-associate-addendum",
+      "https://trust.groq.com/faq"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Fireworks AI",
+    "product": "Fireworks AI",
+    "baa": "yes",
+    "how_to_get_it": "Through sales",
+    "watch_out_for": "Plan and scope are not published",
+    "quote": "Contact sales for Business Associate Agreement (BAA) details.",
+    "quote_source": "https://docs.fireworks.ai/getting-started/glossary",
+    "sources": [
+      "https://docs.fireworks.ai/getting-started/glossary",
+      "https://fireworks.ai/solutions/for-enterprise"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "Hugging Face",
+    "product": "Hugging Face Inference Endpoints",
+    "baa": "unclear",
+    "how_to_get_it": "Ask sales about Enterprise",
+    "watch_out_for": "The only mention we found is a community article, not an official policy",
+    "quote": "Hugging Face offers Business Associate Addendums on the Enterprise plan.",
+    "quote_source": "https://huggingface.co/blog/jeffboudier/soc2-iso27001-ai-compliance-guide",
+    "sources": [
+      "https://huggingface.co/blog/jeffboudier/soc2-iso27001-ai-compliance-guide",
+      "https://huggingface.co/docs/inference-endpoints/security"
+    ],
+    "source_type": "forum",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "model-platforms",
+    "vendor": "OpenRouter",
+    "product": "OpenRouter",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "New data terms start January 10, 2027, so check again",
+    "quote": "We don't offer a HIPAA business associate agreement (BAA) today.",
+    "quote_source": "https://openrouter.ai/blog/insights/governing-team-ai-spend/",
+    "sources": [
+      "https://openrouter.ai/blog/insights/governing-team-ai-spend/",
+      "https://openrouter.ai/assets/data-processing-agreement.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Twilio",
+    "product": "Twilio voice, SIP and SMS",
+    "baa": "some-plans",
+    "how_to_get_it": "Through sales. Needs Security Edition or Enterprise Edition",
+    "watch_out_for": "Only products on Twilio's HIPAA Eligible Services list",
+    "quote": "Customers wishing to sign a BAA with Twilio must have our Security Edition or Enterprise Edition",
+    "quote_source": "https://www.twilio.com/en-us/hipaa",
+    "sources": [
+      "https://www.twilio.com/en-us/hipaa",
+      "https://www.twilio.com/docs/iam/twilio-editions/hippa",
+      "https://www.twilio.com/content/dam/twilio-com/global/en/other/hipaa/pdf/HIPAA-Eligible-Services.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Twilio",
+    "product": "Twilio AI features, such as Conversation Relay",
+    "baa": "some-plans",
+    "how_to_get_it": "Same as above",
+    "watch_out_for": "Most have extra setup rules in Twilio's HIPAA guide",
+    "quote": "Please refer to Architecting for HIPAA on Twilio",
+    "quote_source": "https://www.twilio.com/en-us/hipaa",
+    "sources": [
+      "https://www.twilio.com/en-us/hipaa",
+      "https://www.twilio.com/content/dam/twilio-com/global/en/other/hipaa/pdf/HIPAA-Eligible-Services.pdf"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Telnyx",
+    "product": "Telnyx voice, SIP, fax and US messaging",
+    "baa": "some-plans",
+    "how_to_get_it": "Through sales. You must meet spending levels it does not publish",
+    "watch_out_for": "WebRTC, video, WhatsApp and non-US messaging are not covered",
+    "quote": "Telnyx offers a BAA to customers who meet its commercial thresholds",
+    "quote_source": "https://support.telnyx.com/en/articles/3347891-hipaa-baas-and-the-conduit-exception",
+    "sources": [
+      "https://support.telnyx.com/en/articles/3347891-hipaa-baas-and-the-conduit-exception",
+      "https://telnyx.com/resources/architecting-hipaa-telnyx"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Telnyx",
+    "product": "Telnyx AI assistants",
+    "baa": "some-plans",
+    "how_to_get_it": "Same as above",
+    "watch_out_for": "Only engines Telnyx hosts itself. No PHI in prompts",
+    "quote": "Only engines that Telnyx hosts on its own infrastructure may be used with PHI",
+    "quote_source": "https://telnyx.com/resources/architecting-hipaa-telnyx",
+    "sources": [
+      "https://telnyx.com/resources/architecting-hipaa-telnyx"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Vapi",
+    "product": "Vapi",
+    "baa": "some-plans",
+    "how_to_get_it": "Online add-on, $2,000 a month on any plan",
+    "watch_out_for": "Only approved providers. No PHI in prompts or settings",
+    "quote": "HIPAA is available as a paid compliance add-on with Usage only or any Success Package",
+    "quote_source": "https://docs.vapi.ai/security-and-privacy/hipaa",
+    "sources": [
+      "https://docs.vapi.ai/security-and-privacy/hipaa",
+      "https://docs.vapi.ai/billing/manage-packages-and-add-ons",
+      "https://vapi.ai/pricing",
+      "https://security.vapi.ai/item/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Retell AI",
+    "product": "Retell AI",
+    "baa": "yes",
+    "how_to_get_it": "Online, no extra fee",
+    "watch_out_for": "You still need to check the tools you connect to it",
+    "quote": "There is no additional fee to sign these agreements.",
+    "quote_source": "https://docs.retellai.com/general/compliance",
+    "sources": [
+      "https://docs.retellai.com/general/compliance"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Bland AI",
+    "product": "Bland AI",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan",
+    "watch_out_for": "Scope is not published",
+    "quote": "HIPAA compliant for protected health information, with a BAA on Enterprise",
+    "quote_source": "https://www.bland.ai/ai-information",
+    "sources": [
+      "https://www.bland.ai/ai-information"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "ElevenLabs",
+    "product": "ElevenLabs agents, text to speech and speech to text",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan, through sales",
+    "watch_out_for": "Zero Retention Mode must be on, with approved AI models only",
+    "quote": "BAAs are only available to enterprise customers.",
+    "quote_source": "https://elevenlabs.io/docs/eleven-agents/legal/hipaa",
+    "sources": [
+      "https://elevenlabs.io/docs/eleven-agents/legal/hipaa",
+      "https://compliance.elevenlabs.io/faq"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Deepgram",
+    "product": "Deepgram",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan",
+    "watch_out_for": "Ask which features are covered",
+    "quote": "We sign Business Associate Agreements (BAA) for Enterprise customers",
+    "quote_source": "https://deepgram.com/pricing",
+    "sources": [
+      "https://deepgram.com/pricing",
+      "https://deepgram.com/terms"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "AssemblyAI",
+    "product": "AssemblyAI speech to text",
+    "baa": "yes",
+    "how_to_get_it": "Its pages differ: online or through sales",
+    "watch_out_for": "Do not assume other products, such as LLM Gateway, are covered",
+    "quote": "we offer a standard Business Associate Addendum (BAA)",
+    "quote_source": "https://support.assemblyai.com/articles/6377172244-can-you-sign-a-baa",
+    "sources": [
+      "https://support.assemblyai.com/articles/6377172244-can-you-sign-a-baa",
+      "https://www.assemblyai.com/blog/medical-transcription-services",
+      "https://www.assemblyai.com/solutions/voice-agents-healthcare"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "LiveKit",
+    "product": "LiveKit Cloud",
+    "baa": "some-plans",
+    "how_to_get_it": "Scale plan (from $500 a month) or Enterprise",
+    "watch_out_for": "For hosted AI models, only those on its list are covered",
+    "quote": "without first entering into a LiveKit Business Associate Agreement",
+    "quote_source": "https://livekit.com/legal/hipaa",
+    "sources": [
+      "https://livekit.com/legal/hipaa",
+      "https://livekit.com/pricing",
+      "https://livekit.com/security/overview"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "voice",
+    "vendor": "Cartesia",
+    "product": "Cartesia",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan",
+    "watch_out_for": "Ask which features are covered",
+    "quote": "Enterprise plans include business associate agreements (BAAs)",
+    "quote_source": "https://www.cartesia.ai/learn/cartesia-managed-agents",
+    "sources": [
+      "https://www.cartesia.ai/learn/cartesia-managed-agents",
+      "https://www.cartesia.ai/pricing"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Zoom",
+    "product": "Zoom and its AI features",
+    "baa": "some-plans",
+    "how_to_get_it": "Pro plan at checkout. Business and above through sales",
+    "watch_out_for": "Some AI features may be turned off, and Zoom does not list which",
+    "quote": "AI features, including ZoomMate features, are available to customers with BAAs in place",
+    "quote_source": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0067751",
+    "sources": [
+      "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0067751",
+      "https://www.zoom.com/en/trust/legal-compliance/hipaa-ready/",
+      "https://www.zoom.com/en/blog/zoom-ai-companion-zoommate/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Otter.ai",
+    "product": "Otter.ai",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan with the HIPAA add-on",
+    "watch_out_for": "Signing steps are not public",
+    "quote": "HIPAA compliance (add-on)",
+    "quote_source": "https://otter.ai/pricing",
+    "sources": [
+      "https://otter.ai/pricing",
+      "https://help.otter.ai/hc/en-us/articles/33975072019991-HIPAA-Otter-ai"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Fireflies.ai",
+    "product": "Fireflies",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan with Private Storage",
+    "watch_out_for": "Both the storage setting and the signed BAA are needed",
+    "quote": "HIPAA compliance is only available on Enterprise plans",
+    "quote_source": "https://guide.fireflies.ai/articles/3704059205-set-up-hipaa-compliance-for-your-workspace",
+    "sources": [
+      "https://guide.fireflies.ai/articles/3704059205-set-up-hipaa-compliance-for-your-workspace"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Intercom",
+    "product": "Intercom and its Fin AI agent",
+    "baa": "some-plans",
+    "how_to_get_it": "Expert plan",
+    "watch_out_for": "Covers all Intercom products, but not the other tools you connect",
+    "quote": "your workspace needs to be on the Expert plan",
+    "quote_source": "https://www.intercom.com/help/en/articles/8827723-contacts-faqs",
+    "sources": [
+      "https://www.intercom.com/help/en/articles/8827723-contacts-faqs",
+      "https://www.intercom.com/help/en/articles/9061614-fin-and-intercom-plans-explained"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Zapier",
+    "product": "Zapier",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "Zapier says PHI is not supported",
+    "quote": "Zapier also can’t sign business associate agreements (BAAs)",
+    "quote_source": "https://zapier.com/legal/data-privacy",
+    "sources": [
+      "https://zapier.com/legal/data-privacy"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "Make",
+    "product": "Make",
+    "baa": "unclear",
+    "how_to_get_it": "Ask in writing",
+    "watch_out_for": "We found only forum posts, and no offer of a BAA",
+    "quote": "evaluating the customer’s demand for other certificates (including HIPAA)",
+    "quote_source": "https://community.make.com/t/sign-baa-for-hipaa-compliance/62960",
+    "sources": [
+      "https://community.make.com/t/sign-baa-for-hipaa-compliance/62960",
+      "https://community.make.com/t/updates-on-sigining-baa/97014"
+    ],
+    "source_type": "forum",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "meetings-support-automation",
+    "vendor": "n8n",
+    "product": "n8n Cloud",
+    "baa": "unclear",
+    "how_to_get_it": "Ask in writing",
+    "watch_out_for": "A January 2026 forum reply says there is no BAA. Running n8n on your own covered hosting is a different setup",
+    "quote": "Currently, n8n does not offer a Business Associate Agreement (BAA)",
+    "quote_source": "https://community.n8n.io/t/baa-agreement-for-n8n-cloud/219805",
+    "sources": [
+      "https://community.n8n.io/t/baa-agreement-for-n8n-cloud/219805",
+      "https://docs.n8n.io/privacy-and-security"
+    ],
+    "source_type": "forum",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "AWS",
+    "product": "Amazon Web Services",
+    "baa": "yes",
+    "how_to_get_it": "Online. Accept the BAA in AWS Artifact",
+    "watch_out_for": "PHI only in services on the HIPAA-eligible list",
+    "quote": "AWS has a standard Business Associate Addendum (BAA) we present to customers for signature.",
+    "quote_source": "https://aws.amazon.com/compliance/hipaa-compliance/",
+    "sources": [
+      "https://aws.amazon.com/compliance/hipaa-compliance/",
+      "https://aws.amazon.com/compliance/hipaa-eligible-services-reference/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Google Cloud",
+    "product": "Google Cloud",
+    "baa": "yes",
+    "how_to_get_it": "Online. Accept the BAA",
+    "watch_out_for": "Covered products only, no pre-release features",
+    "quote": "Enter in to a Google Cloud BAA.",
+    "quote_source": "https://docs.cloud.google.com/docs/security/compliance/hipaa",
+    "sources": [
+      "https://docs.cloud.google.com/docs/security/compliance/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Microsoft",
+    "product": "Microsoft Azure",
+    "baa": "yes",
+    "how_to_get_it": "Included in Microsoft's terms",
+    "watch_out_for": "Only services ticked \"HIPAA BAA\" in Microsoft's scope list",
+    "quote": "Microsoft will enter into BAAs with its covered entity and business associate customers.",
+    "quote_source": "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us",
+    "sources": [
+      "https://learn.microsoft.com/en-us/azure/compliance/offerings/offering-hipaa-us",
+      "https://servicetrust.microsoft.com/DocumentPage/7adf2d9e-d7b5-4e71-bad8-713e6a183cf3"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Cloudflare",
+    "product": "Cloudflare",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan",
+    "watch_out_for": "Workers AI, AI Gateway and Vectorize are on its list",
+    "quote": "Cloudflare enters into a BAA with Enterprise-level customers",
+    "quote_source": "https://www.cloudflare.com/trust-hub/compliance-resources/hipaa/",
+    "sources": [
+      "https://www.cloudflare.com/trust-hub/compliance-resources/hipaa/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Vercel",
+    "product": "Vercel",
+    "baa": "some-plans",
+    "how_to_get_it": "Pro with the $350 a month add-on, or Enterprise",
+    "watch_out_for": "AI Gateway coverage is not clear, so ask",
+    "quote": "Signing Business Associate Agreements (BAAs) with eligible Pro and Enterprise customers",
+    "quote_source": "https://vercel.com/docs/security/compliance",
+    "sources": [
+      "https://vercel.com/docs/security/compliance",
+      "https://vercel.com/docs/plans/pro-plan",
+      "https://vercel.com/kb/guide/hipaa-compliance-guide-vercel"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Supabase",
+    "product": "Supabase",
+    "baa": "some-plans",
+    "how_to_get_it": "Team plan or higher, plus the HIPAA add-on",
+    "watch_out_for": "Some security settings are required",
+    "quote": "will need to be at least on the Team Plan to sign a BAA",
+    "quote_source": "https://supabase.com/docs/guides/deployment/shared-responsibility-model",
+    "sources": [
+      "https://supabase.com/docs/guides/deployment/shared-responsibility-model",
+      "https://supabase.com/docs/guides/platform/hipaa-projects",
+      "https://supabase.com/docs/guides/security/hipaa-compliance"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Render",
+    "product": "Render",
+    "baa": "some-plans",
+    "how_to_get_it": "Scale or Enterprise plan, plus 20% on usage",
+    "watch_out_for": "Cannot be undone. Keep PHI out of logs and static sites",
+    "quote": "HIPAA-enabled workspaces require a Scale or Enterprise plan.",
+    "quote_source": "https://render.com/docs/hipaa-compliance",
+    "sources": [
+      "https://render.com/docs/hipaa-compliance"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Railway",
+    "product": "Railway",
+    "baa": "some-plans",
+    "how_to_get_it": "Add-on with a minimum monthly spend",
+    "watch_out_for": "The amount is not published",
+    "quote": "HIPAA BAA is an add-on with a paid monthly spend threshold.",
+    "quote_source": "https://docs.railway.com/enterprise/compliance",
+    "sources": [
+      "https://docs.railway.com/enterprise/compliance",
+      "https://railway.com/pricing"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Fly.io",
+    "product": "Fly.io",
+    "baa": "yes",
+    "how_to_get_it": "Online, free for every organization",
+    "watch_out_for": "Keep PHI out of logs and support tickets. Tigris storage needs its own BAA",
+    "quote": "The BAA is available to every organization at no charge",
+    "quote_source": "https://fly.io/legal/security-questionnaire/",
+    "sources": [
+      "https://fly.io/legal/security-questionnaire/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "DigitalOcean",
+    "product": "DigitalOcean",
+    "baa": "yes",
+    "how_to_get_it": "Ask for the BAA",
+    "watch_out_for": "Only its Covered Products. Managed databases were not on the list we saw, dated July 2024",
+    "quote": "can support HIPAA workloads on defined Covered Products via a signed BAA",
+    "quote_source": "https://www.digitalocean.com/resources/articles/digitalocean-vs-together-ai",
+    "sources": [
+      "https://www.digitalocean.com/blog/host-ephi-on-select-digitalocean-products",
+      "https://www.digitalocean.com/security/shared-responsibility-model-managed-databases",
+      "https://www.digitalocean.com/resources/articles/digitalocean-vs-fireworks-ai"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Databricks",
+    "product": "Databricks on AWS",
+    "baa": "some-plans",
+    "how_to_get_it": "Compliance security profile and an active BAA",
+    "watch_out_for": "Check the list of supported preview features",
+    "quote": "You must also have an active BAA agreement with Databricks before processing any PHI data.",
+    "quote_source": "https://docs.databricks.com/aws/en/security/privacy/hipaa",
+    "sources": [
+      "https://docs.databricks.com/aws/en/security/privacy/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Snowflake",
+    "product": "Snowflake",
+    "baa": "some-plans",
+    "how_to_get_it": "Business Critical edition or higher",
+    "watch_out_for": "Its edition page does not say whether Cortex AI is covered",
+    "quote": "a signed business associate agreement (BAA) must be in place",
+    "quote_source": "https://docs.snowflake.com/en/user-guide/intro-editions",
+    "sources": [
+      "https://docs.snowflake.com/en/user-guide/intro-editions"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "MongoDB",
+    "product": "MongoDB Atlas",
+    "baa": "yes",
+    "how_to_get_it": "Included for pay-as-you-go accounts",
+    "watch_out_for": "If you pay by invoice under an order form, you must ask for it",
+    "quote": "The MongoDB BAA covers MongoDB Atlas, Atlas Charts, Atlas Serverless, Cloud Manager.",
+    "quote_source": "https://www.mongodb.com/products/platform/trust/hipaa",
+    "sources": [
+      "https://www.mongodb.com/products/platform/trust/hipaa"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "hosting-data",
+    "vendor": "Pinecone",
+    "product": "Pinecone",
+    "baa": "some-plans",
+    "how_to_get_it": "Standard plan with the $190 a month add-on (6-month minimum), or Enterprise",
+    "watch_out_for": "You must turn on audit logs",
+    "quote": "HIPAA compliance is available as an optional add-on for $190 per month.",
+    "quote_source": "https://docs.pinecone.io/guides/manage-cost/understanding-cost",
+    "sources": [
+      "https://docs.pinecone.io/guides/manage-cost/understanding-cost",
+      "https://www.pinecone.io/security/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "coding-monitoring",
+    "vendor": "GitHub",
+    "product": "GitHub, including Copilot",
+    "baa": "no",
+    "how_to_get_it": "Not available",
+    "watch_out_for": "Microsoft's BAA does not apply to GitHub. We read this as including Copilot",
+    "quote": "we do not provide BAAs, and Microsoft’s BAA does not apply to our services",
+    "quote_source": "https://ghec.github.trust.page/faq",
+    "sources": [
+      "https://ghec.github.trust.page/faq",
+      "https://copilot.github.trust.page/faq"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19",
+    "check": "manual"
+  },
+  {
+    "category": "coding-monitoring",
+    "vendor": "Cursor",
+    "product": "Cursor (docs now say \"Grok Build\")",
+    "baa": "some-plans",
+    "how_to_get_it": "Enterprise plan, through sales",
+    "watch_out_for": "Only eligible services and models",
+    "quote": "BAAs are available on the Enterprise plan.",
+    "quote_source": "https://docs.grok.com/build/agents-window/enterprise/baa",
+    "sources": [
+      "https://docs.grok.com/build/agents-window/enterprise/baa",
+      "https://trust.cursor.com/faq"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "coding-monitoring",
+    "vendor": "Anthropic",
+    "product": "Claude Code",
+    "baa": "some-plans",
+    "how_to_get_it": "Claude Enterprise with the separate HIPAA configuration applied",
+    "watch_out_for": "VS Code and JetBrains extensions are not covered. Turning on HIPAA alone is not enough",
+    "quote": "Enabling HIPAA alone doesn't bring Claude Code or Cowork under your BAA.",
+    "quote_source": "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+    "sources": [
+      "https://support.claude.com/en/articles/13296973-hipaa-ready-enterprise-plans",
+      "https://code.claude.com/docs/en/hipaa-setup",
+      "https://support.claude.com/en/articles/17318731-unified-claude-coverage-for-hipaa-customers"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "coding-monitoring",
+    "vendor": "Sentry",
+    "product": "Sentry",
+    "baa": "some-plans",
+    "how_to_get_it": "Business plan or higher",
+    "watch_out_for": "Scrub PHI from error reports anyway",
+    "quote": "Business plans or higher",
+    "quote_source": "https://docs.sentry.io/security-legal-pii/security/terms.md",
+    "sources": [
+      "https://docs.sentry.io/security-legal-pii/security/terms.md",
+      "https://sentry.io/legal/baa/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  },
+  {
+    "category": "coding-monitoring",
+    "vendor": "Datadog",
+    "product": "Datadog",
+    "baa": "yes",
+    "how_to_get_it": "Through your account team",
+    "watch_out_for": "Only services on its eligible lists",
+    "quote": "the following Datadog Services are included as “ Eligible Services ” under the applicable Datadog Business Associate Agreement",
+    "quote_source": "https://www.datadoghq.com/legal/hipaa-eligible-services/",
+    "sources": [
+      "https://www.datadoghq.com/legal/hipaa-eligible-services/"
+    ],
+    "source_type": "official",
+    "last_checked": "2026-12-19"
+  }
+]
